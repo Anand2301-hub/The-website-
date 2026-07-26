@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Grand Feast - Premium Authentic Italian dining, menu, and reservations">
+    <title>The Grand Feast | Fine Italian Dining</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===== Navigation Bar with Bookmark and Internal Links ===== -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#hours">Hours</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ===== Header / Hero Section ===== -->
+    <header id="top">
+        <div class="hero-slides" id="heroSlides">
+            <div class="hero-slide active" style="background-image:url('https://media.istockphoto.com/id/92117800/photo/restaurant-le-train-bleu-in-gare-de-lyon.jpg?s=612x612&w=0&k=20&c=CHaVxTdMtKq_jcX1LSQgTd5-POvc8nXUHEo6FCsi0_Y=')"></div>
+            <div class="hero-slide" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn1mf2PGlK5E779YwWG6gfR-627lDfE7ZksoFneA1Z8g&s=10')"></div>
+            <div class="hero-slide" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLPWgim_PuEpbWlrkY-DvVGdVlil--lFsLLebGliUZFA&s=10')"></div>
+            <div class="hero-slide" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGpY6of9m8rbdy1sT55rcWbyvLxXlRqNuG828N2Lcp7A&s=10')"></div>
+            <div class="hero-slide" style="background-image:url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIxrKcrviLbYCkBByv0KAZwF1k8rsmymUA4KEIxU1gaQ&s=10')"></div>
+        </div>
+
+        <button class="hero-arrow prev" id="heroPrev" aria-label="Previous slide">&#8249;</button>
+        <button class="hero-arrow next" id="heroNext" aria-label="Next slide">&#8250;</button>
+
+        <span class="eyebrow">Est. 1998 &bull; Coimbatore, Tamil Nadu</span>
+        <h1>The Grand Feast</h1>
+        <div class="divider"></div>
+        <p class="tagline">Where every meal is a celebration &mdash; authentic Italian flavours, crafted from heirloom recipes and served with genuine warmth.</p>
+        <a class="cta" href="#contact">Reserve a Table</a>
+
+        <div class="hero-dots" id="heroDots">
+            <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+            <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
+            <button class="hero-dot" data-slide="4" aria-label="Slide 5"></button>
+        </div>
+    </header>
+
+    <!-- ===== About Section ===== -->
+    <div class="section" id="about">
+        <span class="section-label">Our Story</span>
+        <h2>A Taste of Italy</h2>
+        <div class="center-divider"></div>
+        <div class="split">
+            <img class="hero-img" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNJqs1XqJcmGe9u-1-uBHNBpRZXckff4ck0LhIN5SvZw&s=10" alt="Restaurant interior">
+            <div class="text">
+                <p>
+                    Welcome to <strong>The Grand Feast</strong>, a family-owned Italian restaurant nestled
+                    in the heart of the city. For over two decades, we have served traditional recipes passed
+                    down through generations, made with fresh, locally-sourced ingredients.
+                </p>
+                <br>
+                <p>
+                    Our chefs bring authentic flavours from every region of Italy &mdash; from the creamy risottos
+                    of the north to the sun-drenched pastas of the south. Every dish is prepared with love and
+                    served with genuine hospitality.
+                </p>
+                <br>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== Menu Section with Table ===== -->
+    <div class="section" id="menu">
+        <span class="section-label">La Carta</span>
+        <h2>Menu Highlights</h2>
+        <div class="center-divider"></div>
+        <p class="lead">A selection of our most-loved dishes, crafted fresh every single day by our kitchen team.</p>
+
+        <div class="card">
+            <table>
+                <caption>Signature Dishes</caption>
+                <thead>
+                    <tr>
+                        <th>Dish</th>
+                        <th>Category</th>
+                        <th>Price (₹)</th>
+                        <th>Chef's Special</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Margherita Pizza</td>
+                        <td>Main Course</td>
+                        <td>350</td>
+                        <td>Yes</td>
+                    </tr>
+                    <tr>
+                        <td>Fettuccine Alfredo</td>
+                        <td>Pasta</td>
+                        <td>420</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td>Bruschetta al Pomodoro</td>
+                        <td>Starter</td>
+                        <td>180</td>
+                        <td>No</td>
+                    </tr>
+                    <tr>
+                        <td>Truffle Tagliatelle</td>
+                        <td>Pasta</td>
+                        <td>560</td>
+                        <td>Yes</td>
+                    </tr>
+                    <tr>
+                        <td>Tiramisu</td>
+                        <td>Dessert</td>
+                        <td>220</td>
+                        <td>Yes</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- Description list for menu categories -->
+            <h3 style="margin-top: 36px;">Menu Categories Explained</h3>
+            <dl>
+                <dt>Antipasti</dt>
+                <dd>Traditional Italian starters, served to awaken the appetite.</dd>
+                <dt>Primi Piatti</dt>
+                <dd>First courses, typically pasta, risotto, or soup.</dd>
+                <dt>Dolci</dt>
+                <dd>Sweet desserts to end your meal on a delightful note.</dd>
+            </dl>
+
+            <!-- Ordered nested list for a 3-course meal structure -->
+            <h3 style="margin-top: 30px;">Recommended 3-Course Meal Order</h3>
+            <ol>
+                <li>Starter
+                    <ol>
+                        <li>Bruschetta al Pomodoro</li>
+                        <li>Caprese Salad</li>
+                    </ol>
+                </li>
+                <li>Main Course
+                    <ol>
+                        <li>Margherita Pizza</li>
+                        <li>Truffle Tagliatelle</li>
+                    </ol>
+                </li>
+                <li>Dessert
+                    <ol>
+                        <li>Tiramisu</li>
+                        <li>Panna Cotta</li>
+                    </ol>
+                </li>
+            </ol>
+
+            <!-- Unordered nested list for dietary options -->
+            <h3 style="margin-top: 30px;">Dietary Options Available</h3>
+            <ul>
+                <li>Vegetarian
+                    <ul>
+                        <li>Margherita Pizza</li>
+                        <li>Bruschetta</li>
+                    </ul>
+                </li>
+                <li>Vegan
+                    <ul>
+                        <li>Grilled Vegetable Platter</li>
+                        <li>Vegan Risotto</li>
+                    </ul>
+                </li>
+                <li>Gluten-Free
+                    <ul>
+                        <li>Gluten-Free Pasta</li>
+                        <li>Caprese Salad</li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ===== Gallery Section with Multiple Images ===== -->
+    <div class="section" id="gallery">
+        <span class="section-label">Visual Feast</span>
+        <h2>Gallery</h2>
+        <div class="center-divider"></div>
+        <p class="lead">A glimpse into our kitchen, dishes, and dining ambience. Tap any photo to see more.</p>
+
+        <div class="gallery">
+            <figure data-name="Margherita Pizza" data-desc="Classic wood-fired pizza topped with fresh mozzarella, San Marzano tomatoes, and basil.">
+                <img src="https://cookingitalians.com/wp-content/uploads/2024/11/Margherita-Pizza.jpg" alt="Authentic Margherita Pizza">
+                <figcaption>Authentic Margherita Pizza</figcaption>
+            </figure>
+            <figure data-name="Handmade Pasta" data-desc="Freshly rolled pasta made in-house daily, tossed in a rich, slow-simmered sauce.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6RyiO6sENhEzBmP3uZR5ph0GdXIw_mIvmBJFOTkh3cnaRQ-t8GDtn7yMI&s=10" alt="Handmade Pasta">
+                <figcaption>Handmade Pasta</figcaption>
+            </figure>
+            <figure data-name="Truffle Tagliatelle" data-desc="Silky tagliatelle finished with shaved black truffle and aged parmesan.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRcVdbiFNQzLbZKzzcRWi-k9WHNvu__hchqxb9gr0xrg&s=10" alt="Truffle Tagliatelle">
+                <figcaption>Truffle Tagliatelle</figcaption>
+            </figure>
+            <figure data-name="House-Made Tiramisu" data-desc="Layers of espresso-soaked ladyfingers and mascarpone cream, dusted with cocoa.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRmGH9-b28Sw7Hvgk4yuUAXBAPxe0wrHnqB08L2LgPtw&s=10" alt="House-Made Tiramisu">
+                <figcaption>House-Made Tiramisu</figcaption>
+            </figure>
+            <figure data-name="Evening Ambience" data-desc="Warm, candlelit interiors designed for an intimate dining experience.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-EtFC9NiOlBy2JUcsW_hgLFDDaptTSl2j0zqO5RuWg&s=10" alt="Evening Ambience">
+                <figcaption>Evening Ambience</figcaption>
+            </figure>
+            <figure data-name="Table for Two" data-desc="A cozy setting perfect for date nights and quiet conversations.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1IIimssud4_UciASmCJbELL7iNS1zwwlYtNEIs1UmGw&s=10" alt="Table for two">
+                <figcaption>Table for Two</figcaption>
+            </figure>
+            <figure data-name="The Grand Spread" data-desc="A generous spread showcasing the best of our seasonal menu.">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSroWROii5XsHX66FVCVC049ERpLZDggxdMYQ51wGieqA&s=10" alt="The Grand Spread">
+                <figcaption>The Grand Spread</figcaption>
+            </figure>
+            <figure data-name="Opulent Display" data-desc="An elegant presentation of our signature courses.">
+                <img src="https://leonardobansko.com/wp-content/uploads/2017/07/italian-cuisine-onex.jpg" alt="Opulent Display food">
+                <figcaption>Opulent Display</figcaption>
+            </figure>
+            <figure data-name="Feasting Together" data-desc="Family-style meals made for sharing with the people who matter most.">
+                <img src="https://la-motte.com/cdn/shop/articles/Pierneef-a-La-Motte-Sunday-Family-Lunch-15.jpg?v=1566897877" alt="Feasting Together">
+                <figcaption>Feasting Together</figcaption>
+            </figure>
+        </div>
+
+        <!-- Clickable image link that navigates to the reservation page -->
+        <h3 style="text-align:center; margin-top: 50px;">Book a Table Online</h3>
+        <p class="lead" style="margin-bottom: 30px;">Click the image below to reserve your table.</p>
+        <div class="reserve-block">
+            <a class="clickable-img-link" href="reservation.html">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGIVvxt23-3Zf78MtD6Hun6TFeqkGnTTbYx-TgIkWcsg&s=10" alt="Reserve a table">
+                <span>Reserve Now &rarr;</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- ===== Gallery Modal Popup ===== -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="gallery-modal-content">
+            <button class="gallery-modal-close" id="galleryModalClose" aria-label="Close">&times;</button>
+            <img id="galleryModalImg" src="" alt="">
+            <div class="gallery-modal-body">
+                <h3 id="galleryModalTitle"></h3>
+                <p id="galleryModalDesc"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== Hours and Location Section ===== -->
+    <div class="section" id="hours">
+        <span class="section-label">Visit Us</span>
+        <h2>Hours &amp; Location</h2>
+        <div class="center-divider"></div>
+        <div class="card">
+            <table>
+                <caption>Opening Hours</caption>
+                <thead>
+                    <tr><th>Day</th><th>Timing</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Monday - Friday</td><td>11:00 AM - 10:30 PM</td></tr>
+                    <tr><td>Saturday - Sunday</td><td>10:00 AM - 11:30 PM</td></tr>
+                </tbody>
+            </table>
+            <p style="margin-top: 20px;">
+                We are located at Karunya Nagar, Coimbatore, Tamil Nadu. Complimentary valet parking is
+                available for all our guests.
+            </p>
+        </div>
+    </div>
+
+    <!-- ===== Contact Section with mailto, tel, and internal bookmark ===== -->
+    <div class="section" id="contact">
+        <span class="section-label">Get in Touch</span>
+        <h2>Contact Us</h2>
+        <div class="center-divider"></div>
+        <p class="lead">We would love to hear from you! Reach out using any of the options below.</p>
+        <div class="contact-links">
+            <a href="mailto:anandhraja0987@gmail.com">Email Us</a>
+            <a href="tel:+918122706528">Call: +91 8122706528</a>
+            <a href="#top">Back to Top</a>
+        </div>
+    </div>
+
+    <!-- ===== Footer Section ===== -->
+    <footer>
+        <p class="footer-title">The Grand Feast</p>
+        <p>&copy; 2026 The Grand Feast. All Rights Reserved.</p>
+        <p>Follow us for updates and offers &nbsp;|&nbsp; <a href="#top">Return to Top</a></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
